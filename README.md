@@ -437,6 +437,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
  
 - <img height="12" width="12" src="https://cdn.zapier.com/zapier/images/favicon.ico" alt="Zapier Logo" /> [Zapier](https://zapier.com/mcp) - Connect your AI Agents to 8,000 apps instantly.
 
+- <img height="12" width="12" src="https://nitrograph.com/favicon.svg" alt="Nitrograph Logo" /> [Nitrograph](https://github.com/nitrographtech/cli) - Unified MCP discovery, OAuth 2.1 software identity, code-enforced spend caps, validated pay-per-call execution, and signed receipts across paid APIs (`https://api.nitrograph.com/mcp`).
+
 <br />
 
 ## 💬 <a name="language"></a>Language & Translation
